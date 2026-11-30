@@ -1,26 +1,49 @@
-# Olá, eu sou o Tiago Soares 👋
+# Tiago Soares
 
-Estou em transição de carreira para **Salesforce**, vindo da área de telecomunicações (fibra óptica). Estudo Administração Salesforce e construo projetos práticos em orgs Developer Edition e Trailhead Playground.
+**Salesforce Admin em formação | CRM | Transição de carreira**
+
+Estou em transição para o ecossistema Salesforce depois de quase quatro anos como técnico de telecomunicações em fibra óptica. Nessa experiência, desenvolvi uma base forte em diagnóstico de falhas, atendimento ao cliente, cumprimento de processos técnicos e registro de ordens de serviço.
+
+Hoje estudo Administração Salesforce e aplico o aprendizado em projetos práticos no Trailhead Playground e em uma org Developer Edition. Busco minha primeira oportunidade em Suporte Salesforce, Administração Salesforce ou CRM júnior.
 
 ## Projetos Salesforce
 
-| Projeto | O que mostra |
-|---|---|
-| [TravelCorp](https://github.com/Taigasoares/travelcorp-salesforce) | App de agência de viagens: 6 objetos, Master-Detail, Lookup, objeto de junção, fórmulas, roll-up summary e permission set |
-| Leitura Force (em andamento) | App de biblioteca: Livro, Empréstimo e Livro do Empréstimo (junção), com fórmula de duração do empréstimo |
+### Leitura Force
 
-## Estudos
+Projeto próprio de biblioteca, desenvolvido durante o curso e ainda em evolução.
 
-- **Administração Salesforce** (curso em andamento) e trilhas do Trailhead
-- **Algoritmos e Lógica de Programação** — Curso em Vídeo (40 h, concluído)
-- **HTML5 e CSS3**, partes 1 a 4 — Alura
-- **Análise e Desenvolvimento de Sistemas** — UniCesumar (trancado)
-- Inglês — CNA
+- Objetos Livro, Empréstimo e Livro do Empréstimo
+- Objeto de junção para relacionar livros e empréstimos
+- Número automático, datas, status e indicador de atraso
+- Fórmula para calcular a duração do empréstimo em dias
+- Próximos passos: List Views, layouts, Dynamic Forms, Validation Rules e Flow
 
-## Ferramentas
+### [TravelCorp](https://github.com/Taigasoares/travelcorp-salesforce)
 
-Salesforce Lightning · Object Manager · Flow · Salesforce CLI · Python · HTML · CSS · Git
+Projeto prático guiado, construído com apoio de IA para estudar a modelagem de uma agência de viagens.
+
+- Seis objetos personalizados e um objeto de junção
+- Relacionamentos Master-Detail e Lookup
+- Fórmulas de idade e preço total
+- Roll-Up Summary para contar reservas
+- Permission Set, dados de teste e documentação no GitHub
+
+## Conhecimentos
+
+- Salesforce: objetos, campos, relacionamentos, fórmulas, Roll-Up Summary, Custom Apps, Tabs, Page Layouts e Permission Sets
+- Em estudo: List Views, Lightning Pages, Dynamic Forms, Validation Rules, Flow, segurança e relatórios
+- Lógica de programação e algoritmos
+- HTML, CSS, Git e GitHub
+
+## Formação e cursos
+
+- Administração Salesforce e trilhas do Trailhead, em andamento
+- Algoritmos e Lógica de Programação, Curso em Vídeo, 40 horas
+- HTML5 e CSS3, partes 1 a 4, Alura
+- Análise e Desenvolvimento de Sistemas, UniCesumar, trancado
+- Inglês, CNA, curso concluído com diploma
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/tiago-soares-0466462aa/)
+- [LinkedIn](https://www.linkedin.com/in/tiago-soares-0466462aa/)
+- Mangaratiba, Rio de Janeiro, Brasil
