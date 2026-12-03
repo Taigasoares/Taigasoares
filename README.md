@@ -28,6 +28,16 @@ Projeto prático guiado, construído com apoio de IA para estudar a modelagem de
 - Roll-Up Summary para contar reservas
 - Permission Set, dados de teste e documentação no GitHub
 
+## Outras iniciativas
+
+### [FT Manager](https://focustechmanager.com.br/)
+
+Cofundador, com atuação em descoberta de produto e relacionamento com clientes em uma iniciativa na fase de pesquisa e validação para organizar o atendimento de pequenas clínicas por WhatsApp Business, com automação e inteligência artificial.
+
+- Criação e validação de ideias para a proposta do produto
+- Contato com clínicas e potenciais clientes, incluindo relacionamento por WhatsApp Business
+- Levantamento de necessidades e colaboração na definição da proposta de valor e das prioridades do projeto
+
 ## Conhecimentos
 
 - Salesforce: objetos, campos, relacionamentos, fórmulas, Roll-Up Summary, Custom Apps, Tabs, Page Layouts e Permission Sets
